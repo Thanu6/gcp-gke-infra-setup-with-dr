@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="gcp-architecture" name="GCP architecture">
+    <mxGraphModel dx="1760" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1080" math="0" shadow="0" background="#f3f6fa">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="background" value="" style="rounded=0;fillColor=#f3f6fa;strokeColor=none;" vertex="1" parent="1"><mxGeometry x="0" y="0" width="1760" height="1080" as="geometry"/></mxCell>
+        <mxCell id="title" value="Google Cloud GKE infrastructure" style="text;html=0;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="35" y="22" width="760" height="40" as="geometry"/></mxCell>
+        <mxCell id="subtitle" value="Private Kubernetes and PostgreSQL with manual pilot-light disaster recovery" style="text;html=0;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="37" y="68" width="1050" height="24" as="geometry"/></mxCell>
+
+        <mxCell id="primary-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="30" y="115" width="825" height="715" as="geometry"/></mxCell>
+        <mxCell id="recovery-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="905" y="115" width="825" height="715" as="geometry"/></mxCell>
+
+
+
+
+
+
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
