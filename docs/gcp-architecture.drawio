@@ -11,7 +11,12 @@
 
         <mxCell id="primary-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="30" y="115" width="825" height="715" as="geometry"/></mxCell>
         <mxCell id="recovery-region" value="" style="rounded=1;arcSize=2;fillColor=#ffffff;strokeColor=#c8d6e5;strokeWidth=1.5;" vertex="1" parent="1"><mxGeometry x="905" y="115" width="825" height="715" as="geometry"/></mxCell>
+        <mxCell id="primary-heading" value="Primary region" style="text;html=0;align=left;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="52" y="135" width="165" height="28" as="geometry"/></mxCell>
+        <mxCell id="primary-location" value="Mumbai / asia-south1" style="text;html=0;align=left;fontFamily=Arial;fontSize=13;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="220" y="140" width="235" height="20" as="geometry"/></mxCell>
+        <mxCell id="recovery-heading" value="Recovery region" style="text;html=0;align=left;fontFamily=Arial;fontSize=19;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="927" y="135" width="178" height="28" as="geometry"/></mxCell>
+        <mxCell id="recovery-location" value="Singapore / asia-southeast1" style="text;html=0;align=left;fontFamily=Arial;fontSize=13;fontColor=#53677d;" vertex="1" parent="1"><mxGeometry x="1110" y="140" width="240" height="20" as="geometry"/></mxCell>
 
+        <mxCell id="primary-vpc" value="" style="rounded=1;arcSize=3;fillColor=#f8fbff;strokeColor=#75a7d9;strokeWidth=1.6;" vertex="1" parent="1"><mxGeometry x="52" y="190" width="478" height="552" as="geometry"/></mxCell>
 
 
 
