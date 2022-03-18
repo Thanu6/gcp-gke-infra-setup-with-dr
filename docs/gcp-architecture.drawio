@@ -24,6 +24,11 @@
         <mxCell id="recovery-vpc-title" value="Custom-mode VPC / recovery" style="text;html=0;align=left;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#172c42;" vertex="1" parent="1"><mxGeometry x="980" y="209" width="310" height="23" as="geometry"/></mxCell>
 
         <mxCell id="primary-subnet" value="" style="rounded=1;arcSize=4;fillColor=#eaf4ff;strokeColor=#a6c5e1;" vertex="1" parent="1"><mxGeometry x="72" y="255" width="438" height="198" as="geometry"/></mxCell>
+        <mxCell id="recovery-subnet" value="" style="rounded=1;arcSize=4;fillColor=#eaf4ff;strokeColor=#a6c5e1;" vertex="1" parent="1"><mxGeometry x="947" y="255" width="438" height="198" as="geometry"/></mxCell>
+        <mxCell id="primary-subnet-title" value="GKE SUBNET / 10.40.0.0/20" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="87" y="268" width="350" height="20" as="geometry"/></mxCell>
+        <mxCell id="recovery-subnet-title" value="GKE SUBNET / 10.41.0.0/20" style="text;html=0;align=left;fontFamily=Arial;fontSize=11;fontStyle=1;fontColor=#52667e;" vertex="1" parent="1"><mxGeometry x="962" y="268" width="350" height="20" as="geometry"/></mxCell>
+        <mxCell id="primary-nodes" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#9bb5cf;" vertex="1" parent="1"><mxGeometry x="92" y="300" width="300" height="75" as="geometry"/></mxCell>
+        <mxCell id="recovery-nodes" value="" style="rounded=1;arcSize=10;fillColor=#ffffff;strokeColor=#8fa9c1;dashed=1;dashPattern=5 4;" vertex="1" parent="1"><mxGeometry x="967" y="300" width="300" height="75" as="geometry"/></mxCell>
 
 
 
