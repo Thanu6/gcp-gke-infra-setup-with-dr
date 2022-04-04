@@ -9,3 +9,5 @@ Mumbai primary and manual pilot-light recovery in Singapore.
 
 [Editable draw.io diagram](docs/gcp-architecture.drawio)
 
+- Each environment has its own custom-mode VPC, regional subnet and separate
+  secondary ranges for GKE Pods and Services. The ranges do not overlap.
