@@ -11,3 +11,7 @@ Mumbai primary and manual pilot-light recovery in Singapore.
 
 - Each environment has its own custom-mode VPC, regional subnet and separate
   secondary ranges for GKE Pods and Services. The ranges do not overlap.
+- VPC routing supplies the default route to Google's default internet gateway;
+  Cloud Router and Cloud NAT provide outbound access without public node IPs.
+  GCP has no separately provisioned Internet Gateway or subnet route table
+  equivalent here. NAT is not an egress firewall.
