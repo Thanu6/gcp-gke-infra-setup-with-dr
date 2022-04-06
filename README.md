@@ -15,3 +15,6 @@ Mumbai primary and manual pilot-light recovery in Singapore.
   Cloud Router and Cloud NAT provide outbound access without public node IPs.
   GCP has no separately provisioned Internet Gateway or subnet route table
   equivalent here. NAT is not an egress firewall.
+- GKE uses a regional control plane, private nodes and a private-only API.
+  Its separate node pool has one node **per zone** by default. Nodes use a
+  dedicated service account and Workload Identity is enabled.
