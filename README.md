@@ -18,3 +18,7 @@ Mumbai primary and manual pilot-light recovery in Singapore.
 - GKE uses a regional control plane, private nodes and a private-only API.
   Its separate node pool has one node **per zone** by default. Nodes use a
   dedicated service account and Workload Identity is enabled.
+- Private Service Access connects each VPC to Google services. The primary
+  Cloud SQL PostgreSQL 14 instance has private IP only, requires SSL and uses
+  regional high availability. Terraform creates an `appdb` database; create
+  users and credentials separately.
