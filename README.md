@@ -26,3 +26,7 @@ Mumbai primary and manual pilot-light recovery in Singapore.
   and point-in-time recovery enabled. Backups use the provider's default
   multi-region location, **not an explicitly selected Singapore location**.
   Check the actual backup location and organization policies in your project.
+- Recovery initially provisions only networking and Private Service Access.
+  A recovery GKE cluster and empty SQL restore target can be enabled manually.
+  There is no automatic regional failover or continuous cross-region replica.
+
