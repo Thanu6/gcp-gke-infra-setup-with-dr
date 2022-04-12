@@ -22,3 +22,7 @@ Mumbai primary and manual pilot-light recovery in Singapore.
   Cloud SQL PostgreSQL 14 instance has private IP only, requires SSL and uses
   regional high availability. Terraform creates an `appdb` database; create
   users and credentials separately.
+- Standard automated backups are configured daily, with 14 backups retained
+  and point-in-time recovery enabled. Backups use the provider's default
+  multi-region location, **not an explicitly selected Singapore location**.
+  Check the actual backup location and organization policies in your project.
