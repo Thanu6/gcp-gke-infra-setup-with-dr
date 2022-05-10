@@ -45,3 +45,12 @@ resource "google_compute_router_nat" "this" {
   }
 }
 
+resource "google_compute_global_address" "private_services" {
+  name          = "${var.name}-private-services"
+  purpose       = "VPC_PEERING"
+  address_type  = "INTERNAL"
+  address       = var.psa_address
+  prefix_length = 16
+  network       = google_compute_network.this.id
+}
+
