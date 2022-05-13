@@ -6,3 +6,7 @@ output "subnetwork_id" {
   value = google_compute_subnetwork.gke.id
 }
 
+output "pod_range_name" {
+  value = google_compute_subnetwork.gke.secondary_ip_range[0].range_name
+}
+
