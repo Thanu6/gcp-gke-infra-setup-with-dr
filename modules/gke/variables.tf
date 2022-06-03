@@ -3,3 +3,4 @@ variable "name" { type = string }
 variable "region" { type = string }
 variable "network" { type = string }
 variable "subnetwork" { type = string }
+variable "pod_range_name" { type = string }
