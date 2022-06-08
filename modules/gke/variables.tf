@@ -6,3 +6,4 @@ variable "subnetwork" { type = string }
 variable "pod_range_name" { type = string }
 variable "service_range_name" { type = string }
 variable "master_cidr" { type = string }
+variable "kubernetes_version" { type = string }
