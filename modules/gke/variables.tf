@@ -7,3 +7,4 @@ variable "pod_range_name" { type = string }
 variable "service_range_name" { type = string }
 variable "master_cidr" { type = string }
 variable "kubernetes_version" { type = string }
+variable "authorized_control_plane_cidrs" { type = list(string) }
