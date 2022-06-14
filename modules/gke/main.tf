@@ -58,3 +58,31 @@ resource "google_container_cluster" "this" {
   depends_on = [google_project_iam_member.node_roles]
 }
 
+resource "google_container_node_pool" "this" {
+  name       = "${var.name}-pool"
+  location   = var.region
+  cluster    = google_container_cluster.this.name
+  node_count = 1
+
+  node_config {
+    machine_type    = "e2-standard-2"
+    service_account = google_service_account.nodes.email
+    oauth_scopes    = ["https://www.googleapis.com/auth/cloud-platform"]
+
+    shielded_instance_config {
+      enable_secure_boot          = true
+      enable_integrity_monitoring = true
+    }
+
+    workload_metadata_config {
+      mode = "GKE_METADATA"
+    }
+  }
+
+  management {
+    auto_repair  = true
+    auto_upgrade = true
+  }
+
+  depends_on = [google_project_iam_member.node_roles]
+}
