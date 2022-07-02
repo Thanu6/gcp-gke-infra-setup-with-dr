@@ -28,3 +28,8 @@ resource "google_sql_database_instance" "this" {
   }
 }
 
+resource "google_sql_database" "application" {
+  count    = var.create_application_database ? 1 : 0
+  name     = "appdb"
+  instance = google_sql_database_instance.this.name
+}
