@@ -3,3 +3,13 @@ variable "project_id" {
   type        = string
 }
 
+variable "name_prefix" {
+  description = "Short lowercase prefix used for resource names."
+  type        = string
+
+  validation {
+    condition     = can(regex("^[a-z]([-a-z0-9]{0,12}[a-z0-9])?$", var.name_prefix))
+    error_message = "Use 1-14 lowercase letters, digits or hyphens, starting with a letter and ending with a letter or digit."
+  }
+}
+
