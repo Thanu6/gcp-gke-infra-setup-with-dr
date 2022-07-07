@@ -13,3 +13,14 @@ variable "name_prefix" {
   }
 }
 
+variable "deployment_mode" {
+  description = "primary for Mumbai or recovery for Singapore; use separate state for each."
+  type        = string
+  default     = "primary"
+
+  validation {
+    condition     = contains(["primary", "recovery"], var.deployment_mode)
+    error_message = "deployment_mode must be primary or recovery."
+  }
+}
+
