@@ -24,3 +24,9 @@ variable "deployment_mode" {
   }
 }
 
+variable "enable_recovery_cluster" {
+  description = "Create the recovery GKE cluster; primary always has a cluster."
+  type        = bool
+  default     = false
+}
+
