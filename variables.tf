@@ -30,3 +30,9 @@ variable "enable_recovery_cluster" {
   default     = false
 }
 
+variable "enable_recovery_database" {
+  description = "Create an empty recovery database instance as a manual restore target."
+  type        = bool
+  default     = false
+}
+
