@@ -42,3 +42,13 @@ variable "kubernetes_version" {
   default     = "1.22.8-gke.201"
 }
 
+variable "authorized_control_plane_cidrs" {
+  description = "Additional CIDR ranges allowed to reach the private GKE control plane, with network connectivity."
+  type        = list(string)
+  default     = []
+
+  validation {
+    condition     = alltrue([for cidr in var.authorized_control_plane_cidrs : can(cidrhost(cidr, 0))])
+    error_message = "Every authorized control-plane range must be a valid CIDR."
+  }
+}
