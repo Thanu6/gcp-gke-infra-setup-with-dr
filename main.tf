@@ -24,3 +24,14 @@ locals {
   create_db  = var.deployment_mode == "primary" || var.enable_recovery_database
 }
 
+module "network" {
+  source = "./modules/network"
+
+  name         = local.name
+  region       = local.config.region
+  node_cidr    = local.config.node_cidr
+  pod_cidr     = local.config.pod_cidr
+  service_cidr = local.config.service_cidr
+  psa_address  = local.config.psa_address
+}
+
