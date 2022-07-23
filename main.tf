@@ -35,3 +35,21 @@ module "network" {
   psa_address  = local.config.psa_address
 }
 
+module "gke" {
+  source = "./modules/gke"
+  count  = local.create_gke ? 1 : 0
+
+  project_id                     = var.project_id
+  name                           = local.name
+  region                         = local.config.region
+  network                        = module.network.network_id
+  subnetwork                     = module.network.subnetwork_id
+  pod_range_name                 = module.network.pod_range_name
+  service_range_name             = module.network.service_range_name
+  master_cidr                    = local.config.master_cidr
+  kubernetes_version             = var.kubernetes_version
+  authorized_control_plane_cidrs = var.authorized_control_plane_cidrs
+
+  depends_on = [module.network]
+}
+
