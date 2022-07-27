@@ -53,3 +53,14 @@ module "gke" {
   depends_on = [module.network]
 }
 
+module "database" {
+  source = "./modules/database"
+  count  = local.create_db ? 1 : 0
+
+  name                        = local.name
+  region                      = local.config.region
+  network                     = module.network.network_id
+  create_application_database = var.deployment_mode == "primary"
+
+  depends_on = [module.network]
+}
