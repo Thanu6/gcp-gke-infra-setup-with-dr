@@ -14,3 +14,8 @@ output "cluster_name" {
   value = local.create_gke ? module.gke[0].name : null
 }
 
+output "cluster_private_endpoint" {
+  value     = local.create_gke ? module.gke[0].private_endpoint : null
+  sensitive = true
+}
+
