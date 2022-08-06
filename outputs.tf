@@ -19,3 +19,7 @@ output "cluster_private_endpoint" {
   sensitive = true
 }
 
+output "database_name" {
+  value = local.create_db ? module.database[0].name : null
+}
+
