@@ -23,3 +23,7 @@ output "database_name" {
   value = local.create_db ? module.database[0].name : null
 }
 
+output "database_private_ip" {
+  value     = local.create_db ? module.database[0].private_ip : null
+  sensitive = true
+}
