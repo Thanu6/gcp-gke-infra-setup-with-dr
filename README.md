@@ -30,3 +30,13 @@ Mumbai primary and manual pilot-light recovery in Singapore.
   A recovery GKE cluster and empty SQL restore target can be enabled manually.
   There is no automatic regional failover or continuous cross-region replica.
 
+## Prerequisites
+
+Use an existing billing-enabled Google Cloud project. Enable the Compute
+Engine, Kubernetes Engine, Cloud SQL Admin, Service Networking, IAM, Cloud
+Resource Manager, Cloud Logging, Cloud Monitoring and Artifact Registry APIs.
+The deployment identity needs permissions to create these resources, grant
+project IAM roles and act as the GKE node service account. API enablement,
+application image publishing, DNS, a VPN or private administration host, and
+application deployment are outside this configuration.
+
