@@ -40,3 +40,8 @@ project IAM roles and act as the GKE node service account. API enablement,
 application image publishing, DNS, a VPN or private administration host, and
 application deployment are outside this configuration.
 
+Install Terraform and the Google Cloud CLI, authenticate with Application
+Default Credentials (`gcloud auth application-default login`), and select the
+project. For non-interactive use, prefer an appropriately scoped service
+account or federation. Avoid service-account key files.
+
