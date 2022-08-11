@@ -45,3 +45,9 @@ Default Credentials (`gcloud auth application-default login`), and select the
 project. For non-interactive use, prefer an appropriately scoped service
 account or federation. Avoid service-account key files.
 
+Copy `sample.tfvars` to `terraform.tfvars` and set your project ID and prefix.
+Set a supported `kubernetes_version` in that file. Sample values contain no
+credentials. Ensure the example CIDRs in `main.tf` do not overlap with any
+networks you plan to connect; do not change CIDRs on an existing deployment
+without planning the migration.
+
