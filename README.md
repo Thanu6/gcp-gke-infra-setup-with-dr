@@ -61,3 +61,9 @@ terraform apply primary.tfplan
 terraform output
 ```
 
+Select the existing workspace on subsequent runs with
+`terraform workspace select primary`. Use an encrypted, access-controlled
+remote backend accessible during a regional outage. Workspaces alone do not
+make state resilient. State and saved plans can contain sensitive cluster
+information; protect them and never commit them.
+
