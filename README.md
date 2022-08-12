@@ -51,3 +51,13 @@ credentials. Ensure the example CIDRs in `main.tf` do not overlap with any
 networks you plan to connect; do not change CIDRs on an existing deployment
 without planning the migration.
 
+```sh
+terraform init
+terraform workspace new primary
+terraform fmt -check -recursive
+terraform validate
+terraform plan -var-file=terraform.tfvars -out=primary.tfplan
+terraform apply primary.tfplan
+terraform output
+```
+
