@@ -67,3 +67,6 @@ remote backend accessible during a regional outage. Workspaces alone do not
 make state resilient. State and saved plans can contain sensitive cluster
 information; protect them and never commit them.
 
+Set the `postgres` user's password securely, then create a least-privileged
+application user and grant it access to `appdb`. For example:
+
