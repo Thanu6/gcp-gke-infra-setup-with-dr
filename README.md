@@ -70,3 +70,8 @@ information; protect them and never commit them.
 Set the `postgres` user's password securely, then create a least-privileged
 application user and grant it access to `appdb`. For example:
 
+```sh
+gcloud sql users set-password postgres --instance=YOUR_PRIMARY_DB \
+  --project=YOUR_PROJECT_ID --prompt-for-password
+```
+
