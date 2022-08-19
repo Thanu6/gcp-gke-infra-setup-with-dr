@@ -75,3 +75,7 @@ gcloud sql users set-password postgres --instance=YOUR_PRIMARY_DB \
   --project=YOUR_PROJECT_ID --prompt-for-password
 ```
 
+The database user, its credentials and application secrets are not managed by
+Terraform. Store and distribute credentials securely. Use TLS and verify the
+server identity according to the Cloud SQL documentation.
+
