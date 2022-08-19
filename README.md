@@ -79,3 +79,11 @@ The database user, its credentials and application secrets are not managed by
 Terraform. Store and distribute credentials securely. Use TLS and verify the
 server identity according to the Cloud SQL documentation.
 
+The GKE API is private. Run `kubectl` from a host with private routing and DNS
+to the control plane. If the host is outside the GKE node subnet, include its
+CIDR in `authorized_control_plane_cidrs`; authorization does not create
+network connectivity. The configuration does not create a bastion or VPN.
+Use `gcloud container clusters get-credentials CLUSTER --region REGION
+--internal-ip` from the connected host, with appropriate IAM and Kubernetes
+RBAC permissions.
+
