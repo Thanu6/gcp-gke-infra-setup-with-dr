@@ -87,3 +87,9 @@ Use `gcloud container clusters get-credentials CLUSTER --region REGION
 --internal-ip` from the connected host, with appropriate IAM and Kubernetes
 RBAC permissions.
 
+## Prepare pilot-light recovery
+
+Copy `sample-recovery.tfvars` to `recovery.tfvars`. Set the **same** project ID
+and prefix as primary and the same supported Kubernetes version. Keep both
+recovery flags `false` initially. Then:
+
