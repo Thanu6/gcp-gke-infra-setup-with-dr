@@ -93,3 +93,10 @@ Copy `sample-recovery.tfvars` to `recovery.tfvars`. Set the **same** project ID
 and prefix as primary and the same supported Kubernetes version. Keep both
 recovery flags `false` initially. Then:
 
+```sh
+terraform workspace new recovery
+terraform plan -var-file=recovery.tfvars -out=recovery.tfplan
+terraform apply recovery.tfplan
+terraform output
+```
+
