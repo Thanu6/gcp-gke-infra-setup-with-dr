@@ -100,3 +100,7 @@ terraform apply recovery.tfplan
 terraform output
 ```
 
+For later runs, select the recovery workspace and always pass
+`-var-file=recovery.tfvars`. Keep this file and the state accessible during an
+outage. Recovery networking and service resources incur charges.
+
