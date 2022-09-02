@@ -104,3 +104,11 @@ For later runs, select the recovery workspace and always pass
 `-var-file=recovery.tfvars`. Keep this file and the state accessible during an
 outage. Recovery networking and service resources incur charges.
 
+## Manual regional recovery
+
+Test this procedure before relying on it; restore time and data loss depend on
+the latest available backup and actual recovery conditions. Standard backups
+remain in the same project, so they do not protect against project deletion.
+Backups do not replicate Kubernetes resources, container images, application
+secrets or traffic configuration. Maintain independent recovery copies.
+
