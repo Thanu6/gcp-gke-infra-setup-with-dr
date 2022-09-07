@@ -112,3 +112,14 @@ remain in the same project, so they do not protect against project deletion.
 Backups do not replicate Kubernetes resources, container images, application
 secrets or traffic configuration. Maintain independent recovery copies.
 
+1. Select the recovery workspace. In `recovery.tfvars`, set both
+   `enable_recovery_cluster` and `enable_recovery_database` to `true`. Apply
+   using `terraform plan -var-file=recovery.tfvars -out=recovery.tfplan` and
+   `terraform apply recovery.tfplan`. This creates an **empty** SQL instance
+   in Singapore and a private GKE cluster. The target needs at least the source
+   instance's vCPU and memory; both use the same tier by default, so review
+   this if the primary has been resized. Keep the flags true while these
+   resources are needed; switching them off plans their destruction.
+2. Record `terraform output -raw database_name` as the recovery instance name.
+   Find a successful standard backup of the primary instance:
+
