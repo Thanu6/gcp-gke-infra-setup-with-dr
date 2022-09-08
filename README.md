@@ -123,3 +123,7 @@ secrets or traffic configuration. Maintain independent recovery copies.
 2. Record `terraform output -raw database_name` as the recovery instance name.
    Find a successful standard backup of the primary instance:
 
+   ```sh
+   gcloud sql backups list --project=YOUR_PROJECT_ID --instance=YOUR_PRIMARY_DB
+   ```
+
