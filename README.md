@@ -127,3 +127,8 @@ secrets or traffic configuration. Maintain independent recovery copies.
    gcloud sql backups list --project=YOUR_PROJECT_ID --instance=YOUR_PRIMARY_DB
    ```
 
+   Check its age and location. During a regional outage, consult Google's
+   documentation for listing backups with a wildcard location.
+3. Restore the selected backup **to the empty recovery instance**, never to
+   the primary instance:
+
