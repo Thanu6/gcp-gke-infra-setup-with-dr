@@ -132,3 +132,10 @@ secrets or traffic configuration. Maintain independent recovery copies.
 3. Restore the selected backup **to the empty recovery instance**, never to
    the primary instance:
 
+   ```sh
+   gcloud sql backups restore BACKUP_ID \
+     --project=YOUR_PROJECT_ID \
+     --backup-instance=YOUR_PRIMARY_DB \
+     --restore-instance=YOUR_RECOVERY_DB
+   ```
+
