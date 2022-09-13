@@ -139,3 +139,17 @@ secrets or traffic configuration. Maintain independent recovery copies.
      --restore-instance=YOUR_RECOVERY_DB
    ```
 
+   This overwrites all data and PITR logs on the target. Confirm the target
+   name carefully. Restored users and databases come from the backup; the
+   recovery Terraform configuration deliberately does not create `appdb`.
+   Do not add networking flags to this existing-instance restore without
+   checking the current Google Cloud documentation.
+4. Verify the restored instance is in `asia-southeast1`, has only a private
+   address on the recovery VPC, still requires SSL, and has the intended
+   backups and PITR settings. Restore operations can change configuration.
+   Check data and TLS connectivity from the recovery network, then review
+   `terraform plan -var-file=recovery.tfvars` for drift before applying it.
+5. Restore application manifests, credentials and images, validate the
+   application, and manually switch traffic and database endpoints. Plan
+   failback separately; do not allow both regions to accept conflicting writes.
+
