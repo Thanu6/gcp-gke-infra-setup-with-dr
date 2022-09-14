@@ -157,3 +157,6 @@ Cloud SQL deletion protection is enabled. Destroying a managed database
 requires an explicit configuration change and apply before a later destroy.
 Backups may be deleted with the source instance; confirm retention separately.
 
+## References
+
+- [GKE private clusters](https://cloud.google.com/kubernetes-engine/docs/how-to/legacy/network-isolation)
