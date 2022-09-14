@@ -153,3 +153,7 @@ secrets or traffic configuration. Maintain independent recovery copies.
    application, and manually switch traffic and database endpoints. Plan
    failback separately; do not allow both regions to accept conflicting writes.
 
+Cloud SQL deletion protection is enabled. Destroying a managed database
+requires an explicit configuration change and apply before a later destroy.
+Backups may be deleted with the source instance; confirm retention separately.
+
