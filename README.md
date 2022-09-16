@@ -160,3 +160,4 @@ Backups may be deleted with the source instance; confirm retention separately.
 ## References
 
 - [GKE private clusters](https://cloud.google.com/kubernetes-engine/docs/how-to/legacy/network-isolation)
+- [Cloud SQL standard backups](https://cloud.google.com/sql/docs/postgres/backup-recovery/backup-options)
