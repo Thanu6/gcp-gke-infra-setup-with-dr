@@ -30,6 +30,19 @@ Mumbai primary and manual pilot-light recovery in Singapore.
   A recovery GKE cluster and empty SQL restore target can be enabled manually.
   There is no automatic regional failover or continuous cross-region replica.
 
+## Versions and limitations
+
+The configuration requires Terraform 1.3 or later and pins Google provider
+4.19.0. It configures PostgreSQL 14 and a minimum GKE version.
+
+The configured GKE version may no longer be available for new clusters.
+Before deployment, set `kubernetes_version` to a currently available version
+for **both** regions, and review and update Terraform, provider and database
+versions as needed. GKE can upgrade the control plane and nodes automatically;
+the configured version is a minimum, not a permanent version lock. Verify
+provider compatibility, regional availability and quota before deploying.
+The node service account uses Google's required GKE node role.
+
 ## Prerequisites
 
 Use an existing billing-enabled Google Cloud project. Enable the Compute
