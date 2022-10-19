@@ -39,7 +39,7 @@ variable "enable_recovery_database" {
 variable "kubernetes_version" {
   description = "Minimum GKE control-plane version; replace the historic default before a new deployment."
   type        = string
-  default     = "1.22.8-gke.201"
+  default     = "1.24.5-gke.600"
 }
 
 variable "authorized_control_plane_cidrs" {
